@@ -24,7 +24,7 @@
     </MudMenu>
     <MudMenuItem class="nav-item " Href="/mythologyList/object" Label="Objects"></MudMenuItem>
     <MudMenuItem class="nav-item " Href="/mythologyList/location" Label="Locations"></MudMenuItem>
-    <MudMenuItem class="nav-item " Href="/mythologyList/aboutus" Label="About Us"></MudMenuItem>
+    <MudMenuItem class="nav-item " Href="/aboutus" Label="About Us"></MudMenuItem>
     <div class="nav-item">
         <MudAutocomplete Style="width: 10rem; margin-top: -1rem;" class="search-bar" Dense="true" T="string" MaxItems="100"
                          Label="Search" Variant="Variant.Text" 
@@ -52,6 +52,7 @@
     private void OnValueChanged(string value)
     {
         _searchString = value;
+        if (string.IsNullOrEmpty(value)) return; // clearing the box shouldn't navigate
         NavigationManager.NavigateTo($"/item/{_searchString}");
     }
 

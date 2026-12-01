@@ -128,28 +128,18 @@ else if (selectedItem is not null)
             </MudStack>
         </MudMainContent>
     </MudStack>
-        
+
+}
+else
+{
+    <p role="alert" class="loading">No entry named "@selectedItemName" was found.</p>
 }
 </MudLayout>
 
 @code{
 
-    private MythologyItem selectedItem
-    {
-        get
-        {
-            if (_mythologyItems.Any())
-            {
-                return _mythologyItems[selectedItemName];
-            }
-
-            return null;
-        }
-        set
-        {
-            
-        }
-    }
+    private MythologyItem? selectedItem =>
+        _mythologyItems.FirstOrDefault(kv => kv.Key.Equals(selectedItemName, StringComparison.OrdinalIgnoreCase)).Value;
 
     [Parameter] public string selectedItemName { get; set; }
     private Dictionary<string, MythologyItem> _mythologyItems = new();

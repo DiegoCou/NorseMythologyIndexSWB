@@ -137,7 +137,7 @@
         "Objects": {
           "Eldhrimnir": {
             "link": "/item/Eldhrimnir",
-            "explanation": "A cauldron used by Andhrimnir to cook the meat of Sæhrimnir for the einherjar in Valhǫll. It is mentioned in relation to Ægir because it is named after him."
+            "explanation": "A cauldron used by Andhrimnir to cook the meat of Sæhrimnir for the einherjar in Valhǫll."
           }
         }
       },
@@ -691,7 +691,7 @@
           "Stanza 15": {
             "explanation": "The dying dragon Fáfnir prophesies that Bilröst will break when the gods ride over it on their way to the final battle at Ragnarök.",
             "quote": "‘Óskópnir it’s called, and there all the gods\nshall sport with spears;\nBilrǫst breaks when they journey away,\nand their steeds swim in the mighty river.",
-            "link": "https://books.openbookpublishers.com/10.11647/obp.0308/ch4.xhtml#_idTextAnchor744"
+            "link": "https://books.openbookpublishers.com/10.11647/obp.0308/ch18.xhtml#_idTextAnchor2069"
           }
         }
       },
@@ -1014,7 +1014,7 @@
         "Vafþrúðnismál (The Lay of Vafthrúdnir)": {
           "link": "https://books.openbookpublishers.com/10.11647/obp.0308/ch3.xhtml#_idTextAnchor512",
           "Stanza 12": {
-            "explanation": "Lorem ipsum dolor sit amet",
+            "explanation": "Dagr is referenced in a verse about the horse Skinfaxi, which pulls the day across the sky.",
             "quote": "‘He’s called Skinfaxi, who hauls the shining\nday over host-men;\nhe’s thought the best of horses among the Hreiðgotar,\nlight always shines from the steed’s mane.’",
             "link": "https://books.openbookpublishers.com/10.11647/obp.0308/ch3.xhtml#_idTextAnchor586"
           },
@@ -1082,10 +1082,10 @@
         },
         "Svipdagsmál (Gróugaldr and Fjǫlsvinnsmál)": {
           "link": "https://books.openbookpublishers.com/10.11647/obp.0308/ch36.xhtml#_idTextAnchor3555",
-          "Stanza 160": {
+          "Stanza 34": {
             "explanation": "To the question of “who of the sons of the Æsir made that which I see within the enclosure?” is responded a list of names, including Dellingr.",
             "quote": "‘Uni and Íri, Bari and Óri,\nVarr and Vegdrasill;\nDóri and Úri, Dellingr, Atvarðr,\nLiðskjálfr, Loki.",
-            "link": "https://books.openbookpublishers.com/10.11647/obp.0308/ch2.xhtml#_idTextAnchor505"
+            "link": "https://books.openbookpublishers.com/10.11647/obp.0308/ch36.xhtml#_idTextAnchor3664"
           }
         }
       },
@@ -1463,7 +1463,6 @@
         },
         "Lokasenna (Loki's Quarrel)": {
           "link": "https://books.openbookpublishers.com/10.11647/obp.0308/ch8.xhtml#_idTextAnchor1078",
-          "Freyja is a prominent character in this poem, engaging directly with Loki.": {},
           "Stanza 29": {
             "explanation": "Freyja speaks, telling Frigg she is mad to incite Loki further, as he knows everyone's secrets.",
             "quote": "Freyja said:\n‘You’re mad, Loki, when you speak your\nhideous, loathsome words;\nI think that Frigg knows all fates,\nthough she doesn’t say them herself!’",
@@ -1487,7 +1486,6 @@
         },
         "Þrymskviða (The Lay of Þrymr)": {
           "link": "https://books.openbookpublishers.com/10.11647/obp.0308/ch9.xhtml#_idTextAnchor1221",
-          "Freyja is central to the plot of this poem, though she refuses to participate directly.": {},
           "Stanza 3": {
             "explanation": "After Thor's hammer is stolen, Loki asks Freyja to lend him her feather-cloak (fjaðrhamr) so he can fly to the land of giants.",
             "quote": "They went to fair Freyja’s dwellings,\nand he spoke these words first of all:\n‘Will you lend me your feather-skin, Freyja,\n[to see] if I can find my hammer?",
@@ -1526,7 +1524,9 @@
         },
         "Hyndluljóð (The Lay of Hyndla)": {
           "link": "https://books.openbookpublishers.com/10.11647/obp.0308/ch35.xhtml#_idTextAnchor3440",
-          "Note": "Since the entire narrative revolves around Freyja, I recommend reading the whole poem. Only a summarization of the poem is given here.",
+          "Note": {
+            "Explanation": "Since the entire narrative revolves around Freyja, I recommend reading the whole poem. Only a summarization of the poem is given here."
+          },
           "Summary": {
             "explanation": "The goddess Freyja awakens the giantess and seeress, Hyndla, demanding her help. Freyja has brought along her human favorite, Óttar. She commands the reluctant Hyndla to recite Óttar's complete family tree so he can claim his inheritance. Hyndla recites a vast genealogy, listing famous heroes, kings, and even gods to establish Óttar's noble ancestry. This recitation is interrupted by a separate, shorter prophecy about the events of Ragnarök. After finishing the lineage, Hyndla tries to give Óttar a poisoned \"ale of forgetfulness.\" Freyja outwits the jötunn woman, protecting Óttar with magic and giving him a \"memory-ale\" instead, ensuring he remembers his heritage."
           }
@@ -1733,14 +1733,13 @@
             "link": "https://books.openbookpublishers.com/10.11647/obp.0308/ch5.xhtml#_idTextAnchor821"
           },
           "Stanza 43": {
-            "explanation": "Frery longing for the meeting.",
+            "explanation": "Freyr longing for the meeting.",
             "quote": "‘Long is a night, long are two,\nhow can I last for three?\nOften a month has seemed to me shorter\nthan this [one] half nuptial-night(?)!’",
             "link": "https://books.openbookpublishers.com/10.11647/obp.0308/ch5.xhtml#_idTextAnchor856"
           }
         },
         "Lokasenna (Loki's Quarrel)": {
           "link": "https://books.openbookpublishers.com/10.11647/obp.0308/ch8.xhtml#_idTextAnchor1078",
-          "In this poem, Loki insults the gods at a feast. Freyr is one of his targets.": {},
           "Stanza 35-36-37": {
             "explanation": "Njordr talks about Freyr, Loki insults him by telling him he is the product of incest and Tyr defends Freyr.",
             "quote": "Njǫrðr said:\n35. ‘This is my comfort, when I was sent far from here\nas a hostage to the gods:\nI fathered a son then, the one whom no one hates,\nand he’s considered the Æsir’s protector!’\n\nLoki said:\n36. ‘Leave off now, Njǫrðr, keep yourself in check!\nI’ll not keep this secret any longer:\nyou begot such a boy on your sister,\nand yet that’s no worse than expected!’\n\nTýr said:\n37. ‘Freyr is the best of all bold riders\nin the Æsir’s courts;\nhe doesn’t make a girl weep, or a man’s wife,\nand he frees everyone from fetters!’",
@@ -1754,7 +1753,7 @@
         },
         "Hyndluljóð (The Lay of Hyndla)": {
           "link": "https://books.openbookpublishers.com/10.11647/obp.0308/ch35.xhtml#_idTextAnchor3440",
-          "Note": "Since the entire narrative revolves around Freyja, I recommend reading the whole poem. Only a summarization of the poem is given here.",
+          "Note": { "explanation": "Since the entire narrative revolves around Freyja, I recommend reading the whole poem. Only a summarization of the poem is given here." },
           "Summary": {
             "explanation": "The goddess Freyja awakens the giantess and seeress, Hyndla, demanding her help. Freyja has brought along her human favorite, Óttar. She commands the reluctant Hyndla to recite Óttar's complete family tree so he can claim his inheritance. Hyndla recites a vast genealogy, listing famous heroes, kings, and even gods to establish Óttar's noble ancestry. This recitation is interrupted by a separate, shorter prophecy about the events of Ragnarök. After finishing the lineage, Hyndla tries to give Óttar a poisoned \"ale of forgetfulness.\" Freyja outwits the jötunn woman, protecting Óttar with magic and giving him a \"memory-ale\" instead, ensuring he remembers his heritage."
           }
@@ -2148,7 +2147,6 @@
         },
         "Lokasenna (Loki's Quarrel)": {
           "link": "https://books.openbookpublishers.com/10.11647/obp.0308/ch8.xhtml#_idTextAnchor1078",
-          "In this poem, Loki insults the gods at a feast. Freyr is one of his targets.": {},
           "Stanza 42": {
             "explanation": "Loki mentions her as “Gymir’s daughter” while flyting with Freyr.",
             "quote": "Loki said:\n42. ‘With gold you had Gymir’s daughter bought,\nand so gave your sword;\nbut when Muspell’s sons ride over106 Myrkviðr,\nthen, wretch, you won’t know how you’ll fight!’",
@@ -2321,6 +2319,77 @@
         }
       }
     },
+  "Geri and Freki": {
+    "tags": [
+      "Other",
+      "Creature"
+    ],
+    "attestations": {
+      "Information": {
+        "Owner": {
+          "Odin (Óðinn)": {
+            "link": "/item/Odin (Óðinn)",
+            "explanation": "Odin's two wolves. Both names mean 'Greedy One'. Odin gives them all the food set on his table, since he himself needs no food and lives on wine alone."
+          }
+        }
+      },
+      "Poetic Edda": {
+        "link": "https://books.openbookpublishers.com/10.11647/obp.0308/",
+        "Grímnismál (The Sayings of Grímnir)": {
+          "link": "https://books.openbookpublishers.com/10.11647/obp.0308/ch4.xhtml#_idTextAnchor634",
+          "Stanza 19": {
+            "explanation": "The only place in the Poetic Edda where Geri and Freki are named as Óðinn's wolves. Óðinn (disguised as Grímnir) says that Herjafǫðr ('Father of Armies') feeds the two wolves, while he himself lives on wine alone. The stanza comes right after the description of the einherjar's food and right before the one about his ravens, Huginn and Muninn.",
+            "author_note": "Óðinn’s wolves. Both names mean ‘Greedy One’.",
+            "quote": "‘Battle-trained, glorious Herjafǫðr\nfeeds Geri and Freki;\nbut on wine alone weapon-noble\nÓðinn always lives.",
+            "link": "https://books.openbookpublishers.com/10.11647/obp.0308/ch4.xhtml#_idTextAnchor715"
+          }
+        },
+        "Helgakviða Hundingsbana in fyrri (The Earlier Lay of Helgi Hundingsbani)": {
+          "link": "https://books.openbookpublishers.com/10.11647/obp.0308/ch12.xhtml#_idTextAnchor1475",
+          "Stanza 13": {
+            "explanation": "The wolves are not named, but Óðinn's wolves appear in a kenning as \"Viðrir's corpse-eager bitches\", Viðrir being an alias of Óðinn. The editor's note explains that \"his bitches are wolves\".",
+            "quote": "Warriors advance to the sword-assembly,\nthat which they laid down at Logafjǫll;\nFróði’s peace was torn apart between enemies,\nViðrir’s corpse-eager bitches go about the island.",
+            "link": "https://books.openbookpublishers.com/10.11647/obp.0308/ch12.xhtml#_idTextAnchor1550"
+          },
+          "Stanza 44": {
+            "explanation": "Freki appears indirectly in the place-name Frekasteinn ('Freki's Stone'), where Sinfjǫtli threatens to feed Guðmundr's corpse to the ravens. Frekasteinn is also the site of Helgi's battle in stanza 53 and reappears in Helgakviða Hjǫrvarðssonar and Helgakviða Hundingsbana ǫnnur.",
+            "author_note": "‘Freki’s Stone’. Freki is both a poetic term for ‘wolf’ and the name of one of Óðinn’s wolves.",
+            "quote": "‘I would sooner sate ravens\non your corpses at Frekasteinn,\nthan entice your bitches to their swill\nor feed gelded boars — may fiends deal with you!’",
+            "link": "https://books.openbookpublishers.com/10.11647/obp.0308/ch12.xhtml#_idTextAnchor1583"
+          }
+        }
+      },
+      "Prose Edda": {
+        "link": "/Data/TheProseEdda.pdf",
+        "Gylfaginning (The Beguiling of Gylfi)": {
+          "link": "/Data/TheProseEdda.pdf#page=34&zoom=auto",
+          "Chapter 38-39 (p.33)": {
+            "explanation": "When Gangleri asks whether Odin eats the same food as the Einherjar, High explains that Odin gives the food on his table to his two wolves, Geri and Freki, because he needs no food himself. A version of Grímnismál stanza 19 is quoted.",
+            "quote": "High said: ‘The food that stands on his table he gives to two wolves of his called Geri and Freki. He himself needs no food: wine is for him both drink and meat. Thus it says here:\n\nGeri and Freki the battle-accustomed father of hosts feeds, but on wine alone splendidly weaponed Odin ever lives.",
+            "link": "/Data/TheProseEdda.pdf#page=61"
+          }
+        },
+        "Skáldskaparmál (The Language of Poetry)": {
+          "link": "/Data/TheProseEdda.pdf#page=87&zoom=auto",
+          "Chapter 57-58 (p.135)": {
+            "explanation": "In the section on the warg (wolf), Snorri explains that wolves are normally referred to in terms of blood or corpses as their food or drink. Both Geri and Freki are given as poetic names for a wolf, each illustrated with a skaldic verse (by Thiodolf and Egil).",
+            "quote": "Sufficient fare was brought to Geri, and the wolf came from the north out of the forest. Sigurd’s son provides wounds to entice it.\nHere it is also called Geri. Freki, as Egil said:\nWhen point-breaker [wave of points = blood] — Freki tore wounds — grated on the prow of the raven’s head.",
+            "link": "/Data/TheProseEdda.pdf#page=163"
+          },
+          "Chapter 58 (p.136)": {
+            "explanation": "In a verse by Thord, both names are used in kennings: carrion is \"Freki's meal\" and blood is \"Geri's ales\".",
+            "quote": "Gialp’s stud waded in blood, and the dusky one’s troop got plenty of Freki’s meal [carrion]. The howler enjoyed Geri’s ales [blood].",
+            "link": "/Data/TheProseEdda.pdf#page=164"
+          },
+          "Chapter 75 (p.164)": {
+            "explanation": "Geri and Freki are both included in the thula (versified list) of names for wolves.",
+            "quote": "Warg, wolf, Geri, watcher and grey beast, Hati, Hrodvitnir and heath-dweller, Freki and forest-dweller, Fenrir...",
+            "link": "/Data/TheProseEdda.pdf#page=192"
+          }
+        }
+      }
+    }
+  },
   "Gjallarhorn": {
     "tags": ["Object"],
     "attestations": {
@@ -3308,7 +3377,7 @@
           "Chapter 21-23 (p.23)": {
             "explanation": "Hænir is named as the hostage exchanged for Niord in the truce between the Æsir and the Vanir.",
             "quote": "‘Niord has a wife called Skadi, daughter of the giant Thiassi. [...] Niord is not of the race of the Æsir. He was brought up in the land of the Vanir, but the Vanir gave him as hostage to the gods and took in exchange as an Æsir-hostage the one called Hænir. He came to be the pledge of truce between the gods and the Vanir.",
-            "link": "https://books.openbookpublishers.com/10.11647/obp.0308/ch1.xhtml#_idTextAnchor136"
+            "link": "/Data/TheProseEdda.pdf#page=51"
           }
         },
         "Skáldskaparmál (The Language of Poetry)": {
@@ -3316,27 +3385,27 @@
           "Introduction (p.59)": {
             "explanation": "Hænir is listed as one of the twelve Æsir serving as judges at Ægir's feast, and also as one of the three Æsir who journeyed and met the giant Thiassi.",
             "quote": "Then the Æsir instituted their banquet and twelve Æsir who were to be judges took their places in their thrones and their names are as follows: Thor, Niord, Freyr, Tyr, Heimdall, Bragi, Vidar, Vali, Uli, Hænir, Forseti, Loki...\n\nHe began his account where three Æsir set out—Odin and Loki and Hænir - and crossed mountains and wildernesses, and food was difficult to come by.",
-            "link": "https://books.openbookpublishers.com/10.11647/obp.0308/ch5.xhtml#_idTextAnchor760"
+            "link": "/Data/TheProseEdda.pdf#page=87"
           },
           "Chapter 8-16 (p.76)": {
             "explanation": "Snorri lists the kennings that can be used to refer to Hænir.",
             "quote": "How shall Hænir be referred to? By calling him Odin’s table-companion or comrade or confidant and the swift As and the long foot and mud-king.",
-            "link": "https://books.openbookpublishers.com/10.11647/obp.0308/ch5.xhtml#_idTextAnchor817"
+            "link": "/Data/TheProseEdda.pdf#page=104"
           },
           "Chapter 22 (p.87)": {
             "explanation": "Loki is referred to by a kenning as \"Hænir's friend\".",
             "quote": "I have heard this, that the trier of Hænir’s mind [Loki] afterwards tricked back the Æsir’s girl-friend with the help of a hawk’s flight-skin...",
-            "link": "https://books.openbookpublishers.com/10.11647/obp.0308/ch5.xhtml#_idTextAnchor822"
+            "link": "/Data/TheProseEdda.pdf#page=115"
           },
           "Chapter 22-23 (p.88)": {
             "explanation": "Loki is referred to by a kenning as \"the trier of Hænir's mind\".",
             "quote": "The much-wise corpse-heap-wave-[blood-]gull [eagle] began to speak from an ancient fir. Hænir’s friend [Loki] was not well disposed to him.\n\nThen the burden of Sigyn’s arms [Loki], whom all the powers eye in his bonds, got stuck to the ski-deity’s [Skadi’s] fosterer [father, Thiassi]. The pole clung to the mighty haunter of Giantland and the hands of Hænir’s good friend [Loki] to the end of the rod.",
-            "link": "https://books.openbookpublishers.com/10.11647/obp.0308/ch5.xhtml#_idTextAnchor826"
+            "link": "/Data/TheProseEdda.pdf#page=116"
           },
           "Chapter 37-39 (p.99)": {
             "explanation": "Hænir is named as one of the three Æsir, with Odin and Loki, who killed Otter and thus became involved in the story of Andvari's gold.",
             "quote": "What is the reason for gold being called otter-payment? It is said that when the Æsir went to explore the whole world – Odin and Loki and Hænir – they came to a certain river and went along the river to a certain waterfall, and by the waterfall there was an otter...",
-            "link": "https://books.openbookpublishers.com/10.11647/obp.0308/ch5.xhtml#_idTextAnchor817"
+            "link": "/Data/TheProseEdda.pdf#page=127"
           }
         }
       }
@@ -4043,7 +4112,7 @@
           }
         },
         "Baldrs draumar (Baldr’s Dreams)": {
-          "link": "https://books.openbookpublishers.com/11647/obp.0308/ch33.xhtml#_idTextAnchor3296",
+          "link": "https://books.openbookpublishers.com/10.11647/obp.0308/ch33.xhtml#_idTextAnchor3296",
           "Stanza 14": {
             "explanation": "Loki is mentioned in reference to his binding and that when he breaks free of his bounds Ragnarok will start.",
             "quote": "‘Ride home, Óðinn, and be proud!\nMay no one come back again to visit me thus\nwhen Loki slips loose from his bonds\nand the doom of the powers comes tearing [down]!’",
@@ -4137,12 +4206,12 @@
           "Chapter 8-16 (p.76-77)": {
             "explanation": "When listing kennings for Heimdall, one is \"Loki’s enemy\". Kennings for Loki himself are then detailed.",
             "quote": "How shall Heimdall be referred to? By calling him [...] Loki’s enemy...\n\nHow shall Loki be referred to? By calling him son of Farbauti and Laufey, of Nal, brother of Byleist and Helblindi, father of Vanargand, i.e. Fenriswolf, and of Iormungand, i.e. the Midgard serpent, and Hel’s and Nari’s and Ali’s relative and father, brother, comrade and table-companion of Odin and the Æsir, Geirrod’s visitor and casket-ornament, thief from giants, of goat and Brisingamen and Idunn’s apples, relative of Sleipnir, husband of Sigyn, enemy of gods, Sif’s hair-harmer, maker of mischief, the cunning As, accuser and tricker of the gods, contriver of Baldr’s death, the bound one, wrangler with Heimdall and Skadi.",
-            "link": "https://books.openbookpublishers.com/10.11647/obp.0308/ch8.xhtml#_idTextAnchor1199"
+            "link": "/Data/TheProseEdda.pdf#page=104"
           },
           "Chapter 17-18 (p.81)": {
             "explanation": "The tale of Thor's visit to Geirrod begins because of Loki. Having been captured by the giant Geirrod, Loki agrees to lure Thor to the giant's court without his protective gear in exchange for his life.",
             "quote": "The story of how Thor went to Geirrod’s courts is worth detailed treatment. On that occasion he did not have the hammer Miollnir or the girdle of might or the iron gauntlets, and that was Loki’s doing. [...] to redeem his life he swore Geirrod oaths that he would get Thor to come to Geirrod’s courts without his bringing either his hammer or girdle of might.",
-            "link": "https://books.openbookpublishers.com/10.11647/obp.0308/ch33.xhtml#_idTextAnchor3330"
+            "link": "/Data/TheProseEdda.pdf#page=109"
           },
           "Chapter 18 (p.83)": {
             "explanation": "In a verse from *Þórsdrápa*, Loki is called \"the sea-thread’s [Midgard serpent’s] father.\"",
@@ -4152,17 +4221,17 @@
           "Chapter 22 (p.87-88)": {
             "explanation": "The poem Haustlǫng is quoted, which retells the story of Idunn's abduction and Loki's role in both her capture and rescue.",
             "quote": "Then the burden of Sigyn’s arms [Loki], whom all the powers eye in his bonds, got stuck to the ski-deity’s [Skadi’s] fosterer [father, Thiassi]. The pole clung to the mighty haunter of Giantland and the hands of Hænir’s good friend [Loki] to the end of the rod.",
-            "link": "https://books.openbookpublishers.com/10.11647/obp.0308/ch36.xhtml#_idTextAnchor3664"
+            "link": "/Data/TheProseEdda.pdf#page=115"
           },
           "Chapter 32-33 (p.95)": {
             "explanation": "During the feast at Ægir's hall that provides the frame for the book's dialogue, Loki's malice is mentioned.",
             "quote": "Then Loki wrangled with all the gods there and killed a slave of Ægir’s called Fimafeng.",
-            "link": "https://books.openbookpublishers.com/10.11647/obp.0308/ch8.xhtml#_idTextAnchor1193"
+            "link": "/Data/TheProseEdda.pdf#page=123"
           },
           "Chapter 34-35 (p.96-97)": {
             "explanation": "The story of the creation of the gods' greatest treasures begins with one of Loki's malicious acts.",
             "quote": "Why is gold called Sif’s hair? Loki Laufeyiarson had done this for love of mischief: he had cut off all Sif’s hair.\n\nAfter wagering his head with the dwarf Brokk that his brother Eitri could not forge treasures as fine as those made by the sons of Ivaldi, Loki loses the bet. To escape decapitation, he argues that the dwarf won his head, but not his neck. Brokk instead sews Loki's lips shut.",
-            "link": "https://books.openbookpublishers.com/10.11647/obp.0308/ch8.xhtml#_idTextAnchor1194"
+            "link": "/Data/TheProseEdda.pdf#page=124"
           },
           "Chapter 37-39 (p.99-100)": {
             "explanation": "While traveling with Odin and Hœnir, Loki carelessly kills an otter, which is revealed to be the son of the magician Hreidmar. To ransom their lives, the gods must cover the otter's skin with gold.",
@@ -5673,6 +5742,7 @@
             "explanation": "Odin's eight-legged horse, born of Loki in mare form and the stallion Svaðilfari. The greatest of all horses."
           },
           "Geri and Freki": {
+            "link": "/item/Geri and Freki",
             "explanation": "Odin's two wolves, whose names mean 'ravenous' and 'greedy'. Odin feeds them all the food set before him at table, as he himself requires only wine."
           },
           "Huginn and Muninn": {
@@ -6409,10 +6479,6 @@
       },
       "Prose Edda": {
         "link": "/Data/TheProseEdda.pdf",
-        "Gylfaginning (The Beguiling of Gylfi)": {
-          "link": "/Data/TheProseEdda.pdf#page=34&zoom=auto",
-          "Rán is not mentioned in this section of the text.": {}
-        },
         "Skáldskaparmál (The Language of Poetry)": {
           "link": "/Data/TheProseEdda.pdf#page=87&zoom=auto",
           "Chapter 24-25 (p.91)": {
@@ -7735,12 +7801,13 @@
            "explanation": "Since the entire narrative revolves around Thor, I recommend reading the whole poem, and only a summarization of the poem is given here."
           },
           "Summary": {
-            "explanation": "The entire poem is a flyting (insult contest) between Thor and Odin, who is disguised as the ferryman Hárbarðr. Thor, returning from \"the east,\" recounts his battles against giants, including Hrungnir, and against troll-women. Hárbarðr belittles Thor's deeds and boasts of his own exploits. Thor is referred to as \"son of Odin,\" \"husband of Sif,\" and \"lord of the goats.\"",
-            "Stanza 23": {
-              "explanation": "Thor says that Midgard would have no humans if he didn’t travel to the east to kill jötnar.",
-              "quote": "Þórr said:\n‘I was in the east and I fought giants,\nbrides skilled in mischief who went to a mountain;\nthe kindred of giants would be large if all had lived —\nthere would be no men under Miðgarðr!\n\nWhat were you doing meanwhile, Hárbarðr?’",
-              "link": "https://books.openbookpublishers.com/10.11647/obp.0308/ch6.xhtml#_idTextAnchor949"
-            }
+            "explanation": "The entire poem is a flyting (insult contest) between Thor and Odin, who is disguised as the ferryman Hárbarðr. Thor, returning from \"the east,\" recounts his battles against giants, including Hrungnir, and against troll-women. Hárbarðr belittles Thor's deeds and boasts of his own exploits. Thor is referred to as \"son of Odin,\" \"husband of Sif,\" and \"lord of the goats.\""
+            
+          },
+          "Stanza 23": {
+            "explanation": "Thor says that Midgard would have no humans if he didn’t travel to the east to kill jötnar.",
+            "quote": "Þórr said:\n‘I was in the east and I fought giants,\nbrides skilled in mischief who went to a mountain;\nthe kindred of giants would be large if all had lived —\nthere would be no men under Miðgarðr!\n\nWhat were you doing meanwhile, Hárbarðr?’",
+            "link": "https://books.openbookpublishers.com/10.11647/obp.0308/ch6.xhtml#_idTextAnchor949"
           }
         },
         "Hymiskviða (The Lay of Hymir)": {
@@ -7959,7 +8026,6 @@
         },
         "Alvíssmál (The Ballad of Alvis)": {
           "link": "https://books.openbookpublishers.com/10.11647/obp.0308/ch11.xhtml#_idTextAnchor1396",
-          "note": "In the poem a dwarf named Alvíss, claims to be engaged to Thor’s daughter, may be about Þrúðr, but the daughter is not named.",
           "Stanza 1 to 8": {
             "explanation": "The woman is mentioned several times, Thor claims to have “most say over the bride, like a father”. It is probably talking about Þrúðr.",
             "quote": "1. ‘Now shall a bride cover the benches with me,\ncome home in my company;\nit’ll seem to everyone a hurried engagement,\nshe shan’t take her leisure at home!’\n\n2. ‘What kind of living thing is that? Why are you so livid around the nose?\nWere you with a corpse last night?\nThere seems to me to be the likeness of giants in you,\nyou weren’t born for a bride!’\n\n3. ‘I am named Alvíss, I live beneath the earth,\nI have a homestead under stone;\nI’ve come to see the man of carts(?),\nlet no one break people’s firm pledge!’\n\n4. ‘I shall break it, because I have most say\nover the bride, like her father;\nI wasn’t at home when she was betrothed to you,\n[I being] the only one who is her giver(?) among the gods.’\n\n5. ‘What kind of man are you who claims authority\nover the fair-glowing woman?\nFew will recognize you, vagrant —\nwho has born you to arm-rings?’\n\n6. ‘I am named Vingþórr — I have wandered widely —\nI am Síðgrani’s son;\nnot with my consent shall you have the young maiden\nand get that marriage.’\n\n7. ‘Your consent is what I soon want to have,\nand to make this marriage;\nI would rather have, than be without,\nthat snow-white maiden.’\n\n8. ‘The maiden’s love won’t be withheld\nfrom you, wise guest,\nif you can tell me all that I want to know\nfrom every world.",
@@ -8067,7 +8133,6 @@
         "link": "https://books.openbookpublishers.com/10.11647/obp.0308/",
         "Lokasenna (Loki's Quarrel)": {
           "link": "https://books.openbookpublishers.com/10.11647/obp.0308/ch8.xhtml#_idTextAnchor1078",
-          "explanation": "Týr appears as a character in this poem, engaging in a direct dialogue with Loki during a feast.",
           "Stanza 37-38-39-40": {
             "explanation": "Týr speaks in defense of the god Freyr after Loki insults him.",
             "quote": "Týr said:\n37. ‘Freyr is the best of all bold riders\nin the Æsir’s courts;\nhe doesn’t make a girl weep, or a man’s wife,\nand he frees everyone from fetters!’\n\nLoki said:\n38. ‘Silence, Týr! You never knew how to\nmake fair [peace] between two [parties];\nI will refer to it, the right hand\nwhich Fenrir tore from you!’\n\nTýr said:\n39. ‘I’m wanting a hand, and you [are wanting] Hróðrsvitnir,\nthe affliction is intense pain for us both;\nthings don’t go well for the wolf, either, who must wait\nin bonds for the darkness of the powers!’\n\nLoki said:\n40. ‘Silence, Týr! It befell your wife\nthat she had a boy by me;\nyou’ve never had an ell or a penny\nfor this outrage, you wretch!",
@@ -8076,7 +8141,6 @@
         },
         "Hymiskviða (The Lay of Hymir)": {
           "link": "https://books.openbookpublishers.com/10.11647/obp.0308/ch7.xhtml#_idTextAnchor990",
-          "explanation": "Týr is a significant supporting character in this poem, where he accompanies Thor on a quest.",
           "Stanza 4-5": {
             "explanation": "The Æsir wish to hold a feast, but need a large cauldron to brew ale for everyone. Týr informs Thor that his father, the jötunn Hymir, possesses such a cauldron.",
             "quote": "4. The glorious gods and the mighty powers\ncould not get it anywhere,\nuntil Týr, out of true loyalty,\nspoke a great piece of kindly advice to Hlórriði alone:\n\n5. ‘To the east23 of the Élivágar lives\nall-wise Hymir at heaven’s end;\nmy fierce father owns a kettle,\na capacious cauldron, one league deep.’",
@@ -8092,11 +8156,10 @@
             "quote": "The young man found his grandmother very loathsome to him —\nshe had nine hundred heads!\nBut another came forward, all-golden,\nwhite-browed, to bring her son a beer-drink:",
             "link": "https://books.openbookpublishers.com/10.11647/obp.0308/ch7.xhtml#_idTextAnchor1043"
           },
-          "Role in the Narrative": "While Thor performs the main heroic deeds (eating Hymir's food, fishing for the Midgard Serpent, and ultimately stealing the cauldron), Týr acts as the guide and instigator of the quest."
+          "Role in the Narrative": { "explanation": "While Thor performs the main heroic deeds (eating Hymir's food, fishing for the Midgard Serpent, and ultimately stealing the cauldron), Týr acts as the guide and instigator of the quest." }
         },
         "Sigrdrífumál (The Lay of Sigrdrifa)": {
           "link": "https://books.openbookpublishers.com/10.11647/obp.0308/ch19.xhtml#_idTextAnchor2102",
-          "explanation": "Týr is mentioned as part of a runic charm for victory.",
           "Stanza 6": {
             "explanation": "The valkyrie Sigrdrifa instructs the hero Sigurd on the use of magic runes. For victory in battle, she tells him to invoke Týr.",
             "quote": "‘Victory-runes you must inscribe if you want to have victory,\nand inscribe them on a sword’s hilt,\nsome on the battle-boards(?), some on the slaughter-cords(?),\nand name Týr twice.",
@@ -8108,7 +8171,7 @@
         "link": "/Data/TheProseEdda.pdf",
         "Gylfaginning (The Beguiling of Gylfi)": {
           "link": "/Data/TheProseEdda.pdf#page=34&zoom=auto",
-          "note": "Conflicting parentage: Gylfaginning and Skáldskaparmál name him a son of Odin, whereas the Poetic Edda's Hymiskviða names him a son of the jötunn Hymir.",
+          "Note": { "explanation": "Conflicting parentage: Gylfaginning and Skáldskaparmál name him a son of Odin, whereas the Poetic Edda's Hymiskviða names him a son of the jötunn Hymir." },
           "Chapter 23-25 (p.24-25)": {
             "explanation": "Týr is introduced as a god of the Æsir, renowned for his bravery and wisdom. His most famous deed, sacrificing his hand to bind Fenrir, is summarized.",
             "quote": "‘There is also an As called Tyr. He is the bravest and most valiant and he has great power over victory in battles. It is good for men of action to pray to him. [...] It is one proof of his bravery that when the Æsir were luring Fenriswolf so as to get the fetter Gleipnir on him, he did not trust them that they would let him go until they placed Tyr’s hand in the wolf’s mouth as a pledge. And when the Æsir refused to let him go then he bit off the hand at the place that is now called the wolf-joint [wrist], and he is one-handed and he is not considered a promoter of settle­ments between people.",
@@ -8562,7 +8625,6 @@
         },
         "Vafþrúðnismál (The Lay of Vafþrúðnir)": {
           "link": "https://www.voluspa.org/vafthrudnismal.htm",
-          "explanation": "Viðarr is named as one of the survivors of Ragnarök who will inhabit the new world.",
           "Stanza 51": {
             "explanation": "Viðarr and Vali will live after Surtr flame. And Viðarr will avenge his father Odin by killing Fenrir.",
             "quote": "Vafþrúðnir said:\n‘Víðarr and Váli will settle in the gods’ sanctuaries\nwhen the dark flame dies;\nMóði and Magni103 will have Mjǫllnir\nand work at the war’s end.",

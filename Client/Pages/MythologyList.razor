@@ -6,7 +6,7 @@
 @inject MythologyService MythologyService
 @inject Microsoft.AspNetCore.Components.NavigationManager navigationManager
 
-<PageTitle>Æsir</PageTitle>
+<PageTitle>@GetTitle(SelectedListName)</PageTitle>
 <MudMainContent Style="overflow-y: auto; height:100vh; width: 100%" class="page-container">
     <MudText Align="Align.Center" Typo="Typo.h4">@GetTitle(SelectedListName)</MudText>
     
@@ -43,7 +43,7 @@
     }
     else
     {
-        <p>No Æsir Items found.</p>
+        <p>No @GetTitle(SelectedListName) found.</p>
     }
 </MudMainContent>
 
@@ -60,6 +60,7 @@
             "aesir" => "Æsir",
             "vanir" => "Vanir",
             "jötunn" => "Jötunn",
+            "human" => "Humans",
             "other" => "Other Beings",
             "object" => "Objects",
             "location" => "Locations",
